@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+#home_div{
+    width: 50%;
+    border: 1px solid lightcoral ;
+    margin: 5px;
+    padding: 10px;
+}
+#sec1{
+    width: 100%;
+   
+}
+#btn_new{
+    padding: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.box{
+    width: 200px;
+    height: 80px;
+    background-color: lightblue;
+    /* transition: background-color 0.3s ease; */
+}
+.box.active{
+    background-color: lightcoral;
+}
+#another{
+    width: 180px;
+    margin-left: 20px;
+    border: 1px dotted ;
+}
